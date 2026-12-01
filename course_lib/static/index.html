@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://eu.i.posthog.com https://eu-assets.i.posthog.com http://127.0.0.1:8787 http://localhost:8787; img-src 'self' data: blob:; media-src 'self' data:; frame-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delightful</title>
+  <script src="/static/theme-init.js"></script>
+  <link rel="stylesheet" href="/static/vendor/katex/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous" />
+  <script defer src="/static/vendor/katex/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+  <script defer src="/static/vendor/katex/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
+  <script defer src="/static/vendor/supabase-js/supabase.js" integrity="sha384-rwykjmWNwVxboyFmvK9OXN0wj9hnMHA2aAHtits54DuACyCq0M2PrSNxhRb+hvXT" crossorigin="anonymous"></script>
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg" />
+  <link rel="stylesheet" href="/static/style.css" />
+  <!-- APP_CONFIG -->
+  <script defer src="/static/delight.js"></script>
+  <script defer src="/static/illustrations.js"></script>
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <section class="lost-page small-window" aria-labelledby="small-window-title" hidden>
+    <div class="squeeze-scene" aria-hidden="true">
+      <span class="squeeze-wall"></span>
+      <img class="squeeze-kubo" src="/static/favicon.svg" alt="" width="72" height="72">
+      <span class="squeeze-wall"></span>
+    </div>
+    <h1 id="small-window-title">Kubo needs more room</h1>
+    <p>Delightful is made for a laptop or desktop window for now. Make this window wider and your course will be right here. If you zoomed in, hold Cmd on a Mac or Ctrl on Windows and press the minus key to zoom back out.</p>
+  </section>
+  <header id="topbar" class="topbar"></header>
+  <main id="app-root" class="app-root">
+    <section class="course-loader startup-loader" hidden>
+      <div class="course-loader-card">
+        <div class="loader-scene" aria-hidden="true">
+          <span class="loader-kubo"><img src="/static/favicon.svg" alt="" width="76" height="76"></span>
+          <span class="loader-stones"><i></i><i></i><i></i></span>
+        </div>
+        <h1 class="brand-name">Delightful</h1>
+        <p role="status">Opening Delightful…</p>
+        <button type="button" class="btn-tactile secondary pill" data-startup-reload hidden>Reload page</button>
+        <noscript><p>Enable JavaScript to open your courses.</p></noscript>
+      </div>
+    </section>
+  </main>
+  <footer id="lesson-footer-host"></footer>
+  <div id="consent-host"></div>
+  <div id="modal-host"></div>
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+  <div id="fx-layer" class="fx-layer" aria-hidden="true"></div>
+</body>
+</html>

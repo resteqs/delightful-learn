@@ -1,0 +1,9 @@
+# Icons and rewards
+
+- Use original game objects for navigation, progress and reward concepts where they fit. Project their front, lit top and shaded side from the same camera as the wallet objects. Give them a surface-bound reflection. Use body-only icons at text size and grounded shadows for presentation-size objects. Keep familiar utility marks for actions like close, back and correct/incorrect.
+- Use the current faceted Kubo on the favicon and brand. Kubo accompanies lessons and rewards. Accessory fit and silhouette contrast need checking on dark surfaces and on non-default shapes.
+- Unit banners pair Kubo with objects from that unit. Draw props with the same camera, solid faces and highlights as the wallet icons.
+- Bronze, Silver and Gold daily quests grant 1.5×, 2× and 3× XP boosts. Show three distinguishable bottle silhouettes in equal icon frames, with a smaller Bronze bottle and the reward values available to assistive technology. A boost activates automatically. The purple timer shows remaining time and bubbles rise throughout the chip. Header icons share a common size and the flame, gem and bolt rest in a fixed pose.
+- Use three grades of the same achievement with harder thresholds. Locked medals retain the medal shape in grey stone. Keep daily quest rewards and repeat practice rewards smaller than meaningful first-time milestones. Rewards need a reason to feel earned.
+- Let earned XP visibly fill from the prior value. Reveal quest rows in order and keep their values visible immediately with reduced motion. Bolts fly from the bolt on the result tile. Chest opening keeps the base planted, separates the lid and gives the treasure a short gold reveal. Save larger celebrations for a quest or completed unit.
+- The header bolt opens XP progress. Label daily, weekly and rank values in text and use a shared scale when comparing totals. Read dates using the wallet’s clock.

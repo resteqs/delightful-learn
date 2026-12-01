@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+progress/srs_state.json
+progress/gamification.json
+progress/*.apkg
+.design_refs/
+.env
+supabase/.temp/
+dist_pages/
+
+# local-only state and old snapshots (added with git baseline, 2026-11-29)
+progress/*.lock
+progress/*.jsonl
+progress/pairing_token.txt
+.backup_*/
+.learn-snapshot/
+*.orig

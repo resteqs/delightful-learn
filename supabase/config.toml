@@ -1,0 +1,14 @@
+project_id = "rl-course"
+
+[auth]
+site_url = "https://resteqs.github.io/course-studio/"
+additional_redirect_urls = [
+  "https://resteqs.github.io/course-studio/",
+  "https://resteqs.github.io/course-studio/**",
+  "http://127.0.0.1:8787/",
+  "http://localhost:8787/",
+]
+
+[auth.email]
+enabled = true
+enable_confirmations = false
