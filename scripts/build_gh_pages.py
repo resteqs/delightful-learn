@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 STATIC = ROOT / "course_lib" / "static"
 OUTPUT = ROOT / "dist_pages"
 PAGES_BASE = "/course-studio/"
-ASSETS = ("theme-init.js", "style.css", "app.js", "delight.js", "illustrations.js", "favicon.svg", "sw.js",
+ASSETS = ("theme-init.js", "style.css", "app.js", "delight.js", "squircle.js", "illustrations.js", "favicon.svg", "sw.js",
           "vendor/codemirror.bundle.mjs", "vendor/codemirror.LICENSE", "vendor/posthog-js.bundle.mjs", "vendor/posthog-js.LICENSE",
           "vendor/katex/katex.min.css", "vendor/katex/katex.min.js", "vendor/katex/auto-render.min.js", "vendor/katex/LICENSE",
           "vendor/supabase-js/supabase.js", "vendor/supabase-js/LICENSE",
