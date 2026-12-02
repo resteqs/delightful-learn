@@ -1306,11 +1306,12 @@ def test_pages_build_publishes_delight_without_private_files(tmp_path, monkeypat
     (tmp_path / "curriculum.json").write_text("private curriculum")
     build_gh_pages.build()
     html = (output / "index.html").read_text()
-    assert html.index('src="./delight.js"') < html.index('src="./illustrations.js"') < html.index('src="./app.js"')
+    assert html.index('src="./delight.js"') < html.index('src="./squircle.js"') < html.index('src="./illustrations.js"') < html.index('src="./app.js"')
+    assert (output / "squircle.js").read_bytes() == (STATIC / "squircle.js").read_bytes()
     assert (output / "delight.js").read_text() == DELIGHT
     assert (output / "illustrations.js").read_text() == ILLUSTRATIONS
     assert {path.name for path in output.iterdir()} == {
-        ".nojekyll", "index.html", "404.html", "app-config.js", "theme-init.js", "style.css", "app.js", "delight.js", "illustrations.js", "favicon.svg",
+        ".nojekyll", "index.html", "404.html", "app-config.js", "theme-init.js", "style.css", "app.js", "delight.js", "squircle.js", "illustrations.js", "favicon.svg",
         "sfx", "sw.js", "vendor", "python-runner.html", "python-runner.js",
         "privacy.html", "privacy-content.html", "privacy.js", "fonts",
     }
@@ -1374,7 +1375,7 @@ def test_login_and_small_window_shell_details():
     assert ".small-window[hidden] { display: flex !important; }" in CSS
     # Offline, the shell is never served without its stylesheet: the cached index and CSS are
     # served together or a self-contained styled page takes over.
-    assert 'CACHE_PREFIX + "v11"' in sw
+    assert 'CACHE_PREFIX + "v12"' in sw
     assert "offlinePage" in sw and "Never serve the shell without its stylesheet" in sw
     # The welcome replaces the feature tour: two steps, no guided-tour button in Settings.
     assert "pref-tour" not in APP and "Show guided tour" not in APP
@@ -2417,7 +2418,7 @@ def test_python_runner_csp_has_no_inline_script_and_ships_external_js(tmp_path, 
     js = (STATIC / "python-runner.js").read_text()
     assert 'self.origin === "null"' in js and 'pyodide/v0.26.4/full/' in js
     sw = (STATIC / "sw.js").read_text()
-    assert '"python-runner.js"' in sw and 'CACHE_PREFIX + "v11"' in sw and "skipWaiting" in sw
+    assert '"python-runner.js"' in sw and 'CACHE_PREFIX + "v12"' in sw and "skipWaiting" in sw
 
     import scripts.build_gh_pages as build_gh_pages
 

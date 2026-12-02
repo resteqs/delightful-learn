@@ -6195,3 +6195,311 @@ body.mode-mission .lesson-stage.lesson-thread.is-reading-page { justify-content:
 .privacy-article h2 { margin: 24px 0 8px; font-size: 18px; color: var(--ink); }
 .privacy-article p { margin: 0 0 12px; line-height: 1.6; color: var(--ink-2); }
 .privacy-article #privacy-loading { color: var(--ink-3); }
+
+/* BEGIN GENERATED SQUIRCLES (scripts/squircle_css.py). Do not edit by hand. */
+/* Squircle corners (decided 2 Dec 2026): strength 2.0, size 100%, radii +40%, pills included. */
+@supports (corner-shape: squircle) {
+  *, *::before, *::after { corner-shape: squircle; }
+  .nav-tab.active::after { border-radius: 4.2px 4.2px 0 0; corner-shape: squircle; }
+  .tab-count { border-radius: 999px; corner-shape: squircle; }
+  .avatar-btn { border-radius: 999px; corner-shape: squircle; }
+  .icon-ghost { border-radius: 999px; corner-shape: squircle; }
+  .timer-capsule { border-radius: 999px; corner-shape: squircle; }
+  .timer-time-btn { border-radius: 11.2px; corner-shape: squircle; }
+  .timer-act-btn { border-radius: 999px; corner-shape: squircle; }
+  .timer-act-btn::before { border-radius: inherit; }
+  .timer-popover { border-radius: 25.2px; corner-shape: squircle; }
+  .timer-preset-btn { border-radius: 14px; corner-shape: squircle; }
+  .timer-custom-input { border-radius: 14px; corner-shape: squircle; }
+  .timer-set-btn { border-radius: 14px; corner-shape: squircle; }
+  .progress-track { border-radius: 999px; corner-shape: squircle; }
+  .progress-fill { border-radius: 999px; corner-shape: squircle; }
+  .progress-fill::before, .xp-bar-fill::before { border-radius: 999px; corner-shape: squircle; }
+  .sidebar-panel, .ach-card, .squad-card, .daily-card { border-radius: 25.2px; corner-shape: squircle; }
+  .xp-bar-track { border-radius: 999px; corner-shape: squircle; }
+  .xp-bar-fill { border-radius: 999px; corner-shape: squircle; }
+  .squad-row { border-radius: 16.8px; corner-shape: squircle; }
+  .ach-row { border-radius: 16.8px; corner-shape: squircle; }
+  .ach-badge { border-radius: 12.6px; corner-shape: squircle; }
+  .continue-card { border-radius: 28px; corner-shape: squircle; }
+  .course-switch-title { border-radius: 14px; corner-shape: squircle; }
+  .today-card { border-radius: 25.2px; corner-shape: squircle; }
+  .today-track { border-radius: 999px; corner-shape: squircle; }
+  .today-fill { border-radius: inherit; }
+  .today-link { border-radius: 999px; corner-shape: squircle; }
+  .rail-entry { border-radius: 25.2px; corner-shape: squircle; }
+  .continue-card, .path-sidebar .sidebar-panel, .today-card, .path-right-rail .squad-card, .path-right-rail .rail-entry { border-radius: 28px; corner-shape: squircle; }
+  .unit-banner { border-radius: 25.2px; corner-shape: squircle; }
+  .unit-banner-relief i { border-radius: 14px; corner-shape: squircle; }
+  .unit-progress-pill { border-radius: 16.8px; corner-shape: squircle; }
+  .path-node:focus-visible .node-puck::after { border-radius: 50%; corner-shape: round; }
+  .node-halo { border-radius: 50%; corner-shape: round; }
+  .node-sparkles i { border-radius: 1.4px; corner-shape: squircle; }
+  .friend-pin { border-radius: 999px; corner-shape: squircle; }
+  .btn-tactile { border-radius: 19.6px; corner-shape: squircle; }
+  .btn-tactile.go { border-radius: 999px; corner-shape: squircle; }
+  .btn-ghost { border-radius: 16.8px; corner-shape: squircle; }
+  .kubo-speech-bubble { border-radius: 22.4px; corner-shape: squircle; }
+  .kubo-speech-bubble code { border-radius: 8.4px; corner-shape: squircle; }
+  .prose blockquote { border-radius: 19.6px; corner-shape: squircle; }
+  .prose code { border-radius: 8.4px; corner-shape: squircle; }
+  .note-surface { border-radius: 22.4px; corner-shape: squircle; }
+  .note-badge { border-radius: 999px; corner-shape: squircle; }
+  .choice-tile { border-radius: 19.6px; corner-shape: squircle; }
+  .choice-key { border-radius: 11.2px; corner-shape: squircle; }
+  .choice-mark { border-radius: 50%; corner-shape: round; }
+  .num-field, .poe-field, .select-field, .text-field { border-radius: 16.8px; corner-shape: squircle; }
+  .terminal-log { border-radius: 16.8px; corner-shape: squircle; }
+  .hint-item { border-radius: 16.8px; corner-shape: squircle; }
+  .hint-item pre { border-radius: 14px; corner-shape: squircle; }
+  .viz-stage { border-radius: 25.2px; corner-shape: squircle; }
+  .slider-range::-webkit-slider-runnable-track { border-radius: 999px; corner-shape: squircle; }
+  .slider-range::-webkit-slider-thumb { border-radius: 50%; corner-shape: round; }
+  .slider-range::-moz-range-track { border-radius: 999px; corner-shape: squircle; }
+  .slider-range::-moz-range-progress { border-radius: 999px; corner-shape: squircle; }
+  .slider-range::-moz-range-thumb { border-radius: 50%; corner-shape: round; }
+  .viz-cell { border-radius: 19.6px; corner-shape: squircle; }
+  .viz-pill { border-radius: 999px; corner-shape: squircle; }
+  .gw-tile { border-radius: 11.2px; corner-shape: squircle; }
+  .drill-stat-pill { border-radius: 999px; corner-shape: squircle; }
+  .status-dot { border-radius: 50%; corner-shape: round; }
+  .flashcard { border-radius: 25.2px; corner-shape: squircle; }
+  .drill-card.has-stack::before, .drill-card.has-stack::after { border-radius: inherit; }
+  #d-reveal .keycap { border-radius: 8.4px; corner-shape: squircle; }
+  .flashcard-answer-slot::-webkit-scrollbar-thumb { border-radius: 999px; corner-shape: squircle; }
+  .street-tag { border-radius: 999px; corner-shape: squircle; }
+  .street-dot { border-radius: 50%; corner-shape: round; }
+  .flashcard-back { border-radius: 22.4px; corner-shape: squircle; }
+  .rate-btn { border-radius: 19.6px; corner-shape: squircle; }
+  .summary-tile { border-radius: 19.6px; corner-shape: squircle; }
+  .unit-sprint-box { border-radius: 22.4px; corner-shape: squircle; }
+  .modal-card { border-radius: 28px; corner-shape: squircle; }
+  .color-swatch { border-radius: 14px; corner-shape: squircle; }
+  .next-unlock { border-radius: 16.8px; corner-shape: squircle; }
+  .toast { border-radius: 16.8px; corner-shape: squircle; }
+  .notification { border-radius: 16.8px; corner-shape: squircle; }
+  .notification-xp { border-radius: 999px; corner-shape: squircle; }
+  .notification-close { border-radius: 11.2px; corner-shape: squircle; }
+  .fx-spark { border-radius: 4.2px; corner-shape: squircle; }
+  .fx-xp-float { border-radius: 999px; corner-shape: squircle; }
+  .studio-dialog { border-radius: 22.4px; corner-shape: squircle; }
+  .unit-sprint-box .flashcard { border-radius: 16.8px; corner-shape: squircle; }
+  .code-shell { border-radius: 16.8px; corner-shape: squircle; }
+  .code-resize-handle { border-radius: 11.2px; corner-shape: squircle; }
+  .code-resize-handle::before { border-radius: 999px; corner-shape: squircle; }
+  .runner-card { border-radius: 16.8px; corner-shape: squircle; }
+  .course-row { border-radius: 22.4px; corner-shape: squircle; }
+  .btn-tactile.pill { border-radius: 999px; corner-shape: squircle; }
+  .stat-pill { border-radius: 999px; corner-shape: squircle; }
+  .jump-item { border-radius: 14px; corner-shape: squircle; }
+  .jump-dot { border-radius: 999px; corner-shape: squircle; }
+  .jump-icon { border-radius: 9.8px; corner-shape: squircle; }
+  .ach-xp { border-radius: 999px; corner-shape: squircle; }
+  .progress-milestone { border-radius: 999px; corner-shape: squircle; }
+  .lesson-stat { border-radius: 999px; corner-shape: squircle; }
+  .pomo-tabs { border-radius: 999px; corner-shape: squircle; }
+  .pomo-tab, .settings-tab { border-radius: 999px; corner-shape: squircle; }
+  .pomo-dot { border-radius: 999px; corner-shape: squircle; }
+  .settings-tabs { border-radius: 999px; corner-shape: squircle; }
+  .pair-code { border-radius: 16.8px; corner-shape: squircle; }
+  .settings-code { border-radius: 14px; corner-shape: squircle; }
+  .theme-select-btn { border-radius: 999px; corner-shape: squircle; }
+  .theme-select-menu { border-radius: 19.6px; corner-shape: squircle; }
+  .theme-select-option { border-radius: 14px; corner-shape: squircle; }
+  .switch { border-radius: 999px; corner-shape: squircle; }
+  .switch-knob { border-radius: 999px; corner-shape: squircle; }
+  .status-badge { border-radius: 999px; corner-shape: squircle; }
+  .rewards-preview { border-radius: 28px; corner-shape: squircle; }
+  .look-tile { border-radius: 19.6px; corner-shape: squircle; }
+  .anki-setup { border-radius: 999px; corner-shape: squircle; }
+  .mastery-row { border-radius: 19.6px; corner-shape: squircle; }
+  .practice-pill { border-radius: 999px; corner-shape: squircle; }
+  @media (hover: hover) and (pointer: fine) {
+    .mastery-row summary:hover { border-radius: 16.8px; corner-shape: squircle; }
+  }
+  @media (max-width: 640px) {
+    .settings-tabs { border-radius: 22.4px; corner-shape: squircle; }
+  }
+  .auth-card { border-radius: 33.6px; corner-shape: squircle; }
+  .bd-float::after { border-radius: 999px; corner-shape: squircle; }
+  .auth-badge { border-radius: 999px; corner-shape: squircle; }
+  .auth-email { border-radius: 999px; corner-shape: squircle; }
+  .pw-toggle { border-radius: 12.6px; corner-shape: squircle; }
+  .auth-spinner { border-radius: 999px; corner-shape: squircle; }
+  .auth-link { border-radius: 11.2px; corner-shape: squircle; }
+  .auth-alert { border-radius: 16.8px; corner-shape: squircle; }
+  .bet-reveal, .sources-box { border-radius: 25.2px; corner-shape: squircle; }
+  .bet-answer { border-radius: 999px; corner-shape: squircle; }
+  .beat-feedback, .bet-ack { border-radius: 16.8px; corner-shape: squircle; }
+  .completion-week li { border-radius: 14px; corner-shape: squircle; }
+  #lesson-quest-progress progress { border-radius: 999px; corner-shape: squircle; }
+  #lesson-quest-progress progress::-webkit-progress-bar { border-radius: 999px; corner-shape: squircle; }
+  #lesson-quest-progress progress::-webkit-progress-value { border-radius: 999px; corner-shape: squircle; }
+  #lesson-quest-progress progress::-moz-progress-bar { border-radius: 999px; corner-shape: squircle; }
+  .loader-stones i { border-radius: 50%; corner-shape: round; }
+  .soon-pill { border-radius: 999px; corner-shape: squircle; }
+  .ach-grid .ach-row { border-radius: 0; }
+  .badge-level { border-radius: 16.8px; corner-shape: squircle; }
+  .loop-phase-btn { border-radius: 14px; corner-shape: squircle; }
+  .discovery-viz .viz-insight { border-radius: 14px; corner-shape: squircle; }
+  .bandit-arm, .algorithm-card { border-radius: 16.8px; corner-shape: squircle; }
+  .viz-meter { border-radius: 999px; corner-shape: squircle; }
+  .viz-target { border-radius: 1.4px; corner-shape: squircle; }
+  .viz-meter > span { border-radius: inherit; }
+  .viz-stats > div { border-radius: 14px; corner-shape: squircle; }
+  .algorithm-detail { border-radius: 16.8px; corner-shape: squircle; }
+  .strength-pip { border-radius: 4.2px; corner-shape: squircle; }
+  .lab-verdict, .code-summary-bar { border-radius: 16.8px; corner-shape: squircle; }
+  .checks-list .first-failure { border-radius: 14px; corner-shape: squircle; }
+  .code-line-jump kbd { border-radius: 5.6px; corner-shape: squircle; }
+  .lesson-combo { border-radius: 999px; corner-shape: squircle; }
+  .fx-confetti { border-radius: 50%; corner-shape: round; }
+  .fx-confetti.shape-1 { border-radius: 999px; corner-shape: squircle; }
+  .fx-confetti.shape-2 { border-radius: 0; }
+  .ach-summary { border-radius: 19.6px; corner-shape: squircle; }
+  .ach-grid .ach-badge { border-radius: 50%; corner-shape: round; }
+  .ach-meter { border-radius: 999px; corner-shape: squircle; }
+  .ach-meter-fill { border-radius: inherit; }
+  .ach-grid .unlocked .ach-badge::before { border-radius: 50%; corner-shape: round; }
+  .ach-grid .unlocked .ach-badge::after { border-radius: inherit; }
+  .check-summary-icon { border-radius: 50%; corner-shape: round; }
+  .check-summary { border-radius: 22.4px; corner-shape: squircle; }
+  .course-icon { border-radius: 16.8px; corner-shape: squircle; }
+  .lesson-scene { border-radius: 19.6px; corner-shape: squircle; }
+  .bandit-stage { border-radius: 19.6px; corner-shape: squircle; }
+  .diner-token { border-radius: 50%; corner-shape: round; }
+  .bandit-reward { border-radius: 8.4px; corner-shape: squircle; }
+  .bandit-puff { border-radius: 50%; corner-shape: round; }
+  .bellman-tile { border-radius: 16.8px; corner-shape: squircle; }
+  .bellman-tile.has-token::before { border-radius: 50%; corner-shape: round; }
+  .bellman-readout { border-radius: 14px; corner-shape: squircle; }
+  .bellman-track { border-radius: 5.6px; corner-shape: squircle; }
+  .bellman-track > span { border-radius: inherit; }
+  .viz-next-chip { border-radius: 999px; corner-shape: squircle; }
+  .bellman-branch-bar { border-radius: 11.2px; corner-shape: squircle; }
+  .bellman-tip > i { border-radius: 2.8px; corner-shape: squircle; }
+  .fx-ring { border-radius: 50%; corner-shape: round; }
+  .diner-token::before, .diner-token::after { border-radius: 50%; corner-shape: round; }
+  .bellman-ripple, .bellman-ripple::after { border-radius: 50%; corner-shape: round; }
+  .dp-tile { border-radius: 16.8px; corner-shape: squircle; }
+  .streak-btn { border-radius: 999px; corner-shape: squircle; }
+  .boost-pill { border-radius: 999px; corner-shape: squircle; }
+  .quest-track { border-radius: 999px; corner-shape: squircle; }
+  .quest-fill { border-radius: inherit; }
+  .quest-fill::before { border-radius: 999px; corner-shape: squircle; }
+  .quest-chest::before { border-radius: 50%; corner-shape: round; }
+  .boost-badge, .ice-badge { border-radius: 50%; corner-shape: round; }
+  .boost-banner.ready .boost-badge::after { border-radius: 50%; corner-shape: round; }
+  .boost-banner, .boost-offer { border-radius: 19.6px; corner-shape: squircle; }
+  .boost-meter { border-radius: 999px; corner-shape: squircle; }
+  .boost-meter-fill { border-radius: inherit; }
+  .btn-tactile.boost-go { border-radius: 999px; corner-shape: squircle; }
+  .boost-tag { border-radius: 999px; corner-shape: squircle; }
+  .gem-count.large { border-radius: 999px; corner-shape: squircle; }
+  .gem-buy { border-radius: 14px; corner-shape: squircle; }
+  .shop-card { border-radius: 22.4px; corner-shape: squircle; }
+  .streak-pager-btn { border-radius: 14px; corner-shape: squircle; }
+  .ice-stock { border-radius: 19.6px; corner-shape: squircle; }
+  .segmented { border-radius: 16.8px; corner-shape: squircle; }
+  .segmented button { border-radius: 12.6px; corner-shape: squircle; }
+  .lb-rank { border-radius: 999px; corner-shape: squircle; }
+  .you-pill { border-radius: 999px; corner-shape: squircle; }
+  .share-btn { border-radius: 999px; corner-shape: squircle; }
+  .invite-banner { border-radius: 22.4px; corner-shape: squircle; }
+  .wallet-stat { border-radius: 999px; corner-shape: squircle; }
+  .course-load-notice { border-radius: 16.8px; corner-shape: squircle; }
+  .sync-notice { border-radius: 16.8px; corner-shape: squircle; }
+  .squeeze-wall { border-radius: 8.4px; corner-shape: squircle; }
+  .streak-cal { border-radius: 22.4px; corner-shape: squircle; }
+  .streak-week:not(.streak-week-head) { border-radius: 19.6px; corner-shape: squircle; }
+  .streak-day { border-radius: 16.8px; corner-shape: squircle; }
+  .streak-day-dot { border-radius: 14px; corner-shape: squircle; }
+  .streak-week:not(.is-full) .streak-day.done + .streak-day.done { border-start-start-radius: 0; border-end-start-radius: 0; }
+  .streak-week:not(.is-full) .streak-day.done:has(+ .streak-day.done) { border-start-end-radius: 0; border-end-end-radius: 0; }
+  .streak-day.iced .streak-day-dot { border-radius: 11.2px 16.8px 12.6px 16.8px; corner-shape: squircle; }
+  .streak-day-milestone { border-radius: 999px; corner-shape: squircle; }
+  .anki-beat-card { border-radius: 28px; corner-shape: squircle; }
+  .completion-tile { border-radius: 22.4px; corner-shape: squircle; }
+  .completion-tile > span { border-radius: 16.8px; corner-shape: squircle; }
+  .lesson-chest { border-radius: 33.6px; corner-shape: squircle; }
+  .ach-medal-face { border-radius: 50%; corner-shape: round; }
+  .ach-medal.locked .ach-medal-face::after { border-radius: 50%; corner-shape: round; }
+  .settings-nav-item { border-radius: 16.8px; corner-shape: squircle; }
+  .boost-badge, .ice-badge, .boost-badge.medallion, .ice-badge.medallion { border-radius: 0; }
+  .lesson-equation { border-radius: 19.6px; corner-shape: squircle; }
+  .recap-intro-icon { border-radius: 28px; corner-shape: squircle; }
+  .recap-card-edge { border-radius: 19.6px 19.6px 0 0; corner-shape: squircle; }
+  .bonus-quest-reward { border-radius: 19.6px; corner-shape: squircle; }
+  .tour-spotlight { border-radius: 19.6px; corner-shape: squircle; }
+  .tour-card { border-radius: 23.8px; corner-shape: squircle; }
+  .theme-pick-card { border-radius: 22.4px; corner-shape: squircle; }
+  .tp-window { border-radius: 16.8px; corner-shape: squircle; }
+  .tp-dot { border-radius: 50%; corner-shape: round; }
+  .tp-pill { border-radius: 999px; corner-shape: squircle; }
+  .tp-line { border-radius: 4.2px; corner-shape: squircle; }
+  .tp-continue { border-radius: 999px; corner-shape: squircle; }
+  .loop-progress-track { border-radius: 14px; corner-shape: squircle; }
+  .loop-progress-track > span { border-radius: inherit; }
+  .studio-dialog.trophy-dialog { border-radius: 22.4px 0 0 22.4px; corner-shape: squircle; }
+  .unit-unlock-ribbon { border-radius: 22.4px; corner-shape: squircle; }
+  .algorithm-scene { border-radius: 19.6px; corner-shape: squircle; }
+  .social-head h1:focus-visible { border-radius: 8.4px; corner-shape: squircle; }
+  .social-card { border-radius: 25.2px; corner-shape: squircle; }
+  .social-empty { border-radius: 25.2px; corner-shape: squircle; }
+  .league-list .lb-row { border-radius: 0; }
+  .lb-row-body { border-radius: 19.6px; corner-shape: squircle; }
+  .friend-card { border-radius: 25.2px; corner-shape: squircle; }
+  .add-friend-hero { border-radius: 22.4px; corner-shape: squircle; }
+  .friend-profile-hero { border-radius: 25.2px; corner-shape: squircle; }
+  .friend-stats > div { border-radius: 19.6px; corner-shape: squircle; }
+  .friend-remove-confirm { border-radius: 19.6px; corner-shape: squircle; }
+  .recap-card-edge { border-radius: 25.2px; corner-shape: squircle; }
+  .recall-session .flashcard.drill-card { border-radius: 25.2px; corner-shape: squircle; }
+  #active-beat[data-beat-kind="beat_md"] > .prose::before { border-radius: 5.6px; corner-shape: squircle; }
+  .bet-radio { border-radius: 50%; corner-shape: round; }
+  .bet-radio::before { border-radius: 50%; corner-shape: round; }
+  .debrief-concepts li { border-radius: 19.6px; corner-shape: squircle; }
+  .debrief-concepts li::before { border-radius: 2.8px; corner-shape: squircle; }
+  .code-setup-failure { border-radius: 19.6px; corner-shape: squircle; }
+  .completion-open-work { border-radius: 19.6px; corner-shape: squircle; }
+  :is(.btn-tactile:is(.go, .accent, .danger, .boost-go), .gem-buy):not(:disabled, [aria-disabled="true"])::before { border-radius: 54% 52% 48% 46%; corner-shape: round; }
+  .boost-particles i { border-radius: 50%; corner-shape: round; }
+  .topbar .nav-tab { border-radius: 999px; corner-shape: squircle; }
+  .friend-add-art i { border-radius: 50%; corner-shape: round; }
+  .friend-add-art i::before, .friend-add-art i::after { border-radius: 2.8px; corner-shape: squircle; }
+  :is(.progress-fill,.xp-bar-fill,.today-fill,.quest-fill,.ach-meter-fill,.boost-meter-fill,.loop-progress-track > span)::before { border-radius: 999px; corner-shape: squircle; }
+  .xp-report section, .xp-report figure { border-radius: 18.2px; corner-shape: squircle; }
+  .league-standing { border-radius: 19.6px; corner-shape: squircle; }
+  .lb-rank-medal { border-radius: 0; }
+  .league-slot { border-radius: 19.6px; corner-shape: squircle; }
+  .league-slot > span { border-radius: 999px; corner-shape: squircle; }
+  .friends-league-link { border-radius: 25.2px; corner-shape: squircle; }
+  .completion-week { border-radius: 999px; corner-shape: squircle; }
+  .completion-week li { border-radius: 999px; corner-shape: squircle; }
+  .completion-week li.join-next { border-start-end-radius: 0; border-end-end-radius: 0; }
+  .completion-week li.join-prev { border-start-start-radius: 0; border-end-start-radius: 0; }
+  .shop-kubo { border-radius: 28px; corner-shape: squircle; }
+  .shop-kubo-stage { border-radius: 22.4px; corner-shape: squircle; }
+  .shop-next { border-radius: 19.6px; corner-shape: squircle; }
+  .shop-buy-row { border-radius: 16.8px; corner-shape: squircle; }
+  .shop-state { border-radius: 16.8px; corner-shape: squircle; }
+  .gem-look { border-radius: 22.4px; corner-shape: squircle; }
+  .gem-look-art { border-radius: 16.8px; corner-shape: squircle; }
+  .gem-buy { border-radius: 16.8px; corner-shape: squircle; }
+  .gem-buy-price { border-radius: 12.6px; corner-shape: squircle; }
+  .color-swatch { border-radius: 16.8px; corner-shape: squircle; }
+  .swatch-lock { border-radius: 8.4px; corner-shape: squircle; }
+  .settings-kubo { border-radius: 28px; corner-shape: squircle; }
+  .settings-kubo-art { border-radius: 22.4px; corner-shape: squircle; }
+  .studio-dialog.menu-screen[open] { border-radius: 0; }
+  .page-dot { border-radius: 999px; corner-shape: squircle; }
+  .page-dot > span:not(.sr-only) { border-radius: 999px; corner-shape: squircle; }
+  .note-aside::before { border-radius: 4.2px; corner-shape: squircle; }
+  .note-aside { border-radius: 19.6px; corner-shape: squircle; }
+  .issue-chip span { border-radius: 999px; corner-shape: squircle; }
+  .issue-context { border-radius: 16.8px; corner-shape: squircle; }
+  .consent-banner { border-radius: 28px; corner-shape: squircle; }
+  .consent-banner .consent-btn { border-radius: 999px; corner-shape: squircle; }
+  .privacy-article { border-radius: 28px; corner-shape: squircle; }
+}
+/* END GENERATED SQUIRCLES */

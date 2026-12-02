@@ -1,9 +1,9 @@
 const scope = new URL(self.registration.scope);
 const CACHE_PREFIX = "delightful-learn-shell-" + scope.pathname + "-";
-const CACHE = CACHE_PREFIX + "v11";
+const CACHE = CACHE_PREFIX + "v12";
 const shell = new URL("./", scope);
 const appShellAssets = new Set([
-  "index.html", "theme-init.js", "app-config.js", "style.css", "delight.js", "illustrations.js", "app.js", "favicon.svg",
+  "index.html", "theme-init.js", "app-config.js", "style.css", "delight.js", "squircle.js", "illustrations.js", "app.js", "favicon.svg",
   "vendor/codemirror.bundle.mjs", "vendor/posthog-js.bundle.mjs",
   "vendor/katex/katex.min.css", "vendor/katex/katex.min.js", "vendor/katex/auto-render.min.js",
   "vendor/supabase-js/supabase.js",
